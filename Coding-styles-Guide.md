@@ -1,6 +1,7 @@
+### **Javascript**  styles guide
 **We follow es6 up to 2019 version. Devs have the freedom to use whichever syntax but must respect the following rules**
 
-### 1. ASYNC/AWAIT
+**1. ASYNC/AWAIT**
 When we make promise call (http requests), it is preffered to do async/await to avoid callback hells
 
 ```js
@@ -31,7 +32,7 @@ try {
 }
 ```
 
-### 2. Nullable values
+**2. Nullable values**
 
 //todo
 
