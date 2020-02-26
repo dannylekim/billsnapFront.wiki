@@ -7,5 +7,6 @@ src/
        Login/ (Note that everything in this folder belongs to Login page)
             <component file>
             <stylesheet>
-            <tests>
+            __test__/
+                 <tests>
 ```
