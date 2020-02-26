@@ -1,4 +1,4 @@
-In this project, we use `scss` (an enhanced version of css). This allows use to do stuff like assigning variables to hex values or optimizations shades and even looping through elements! This isn't a syntax guide, but rather set of rules we follow.
+In this project, we use [`scss`](https://sass-lang.com/guide) (an enhanced version of css). To avoid inconsistency, we will be following the rules below.
 
 ***
 
